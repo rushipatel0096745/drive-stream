@@ -1,0 +1,1 @@
+-keep class com.haircutstream.app.data.model.** { *; }
