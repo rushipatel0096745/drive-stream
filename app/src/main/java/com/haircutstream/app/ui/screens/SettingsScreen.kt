@@ -368,7 +368,7 @@ private fun ChannelAccountCard(
             OutlinedTextField(
                 value = ytChannelInput,
                 onValueChange = { ytChannelInput = it },
-                label = { Text("YouTube Channel ID (optional)") },
+                label = { Text("YouTube Channel URL, @handle, or ID") },
                 singleLine = true,
                 colors = OutlinedTextFieldDefaults.colors(
                     focusedTextColor = YtTextPrimary,
